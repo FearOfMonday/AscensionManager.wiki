@@ -1,5 +1,5 @@
 # How to use
-First thing first if you havent for some reason, setup your mod in accordance with BaseMod.
+First thing first, if you haven't for some reason, set up your mod in accordance with [BaseMod](https://github.com/daviscook477/BaseMod/wiki/Starting-Your-Mod).
 
 Then in your receivePostInitialize method you can call AscensionManager to register some basic information.
 
@@ -12,18 +12,18 @@ public void receivePostInitialize() {
 }
 ```
 Parameters are:
-- imagePath - Optional, path to an image in your resource folder. This image will be displayed next to your name in the player select menu. 
-Image needs to be size 40x40 to be displayed correctly.
-- id - This id is used to access your ascension data for later, can be anything as long as it is unique.
-- name - Name for your ascension data set, will be displayed in the character select menu and during your run. Preferably this would be less than 20 characters otherwise it will be displayed over numbers and stuff.
-- ascensionText - A String array where your descriptions for each ascension level is stored. The size of this array determines how many levels your ascension data contains.
-- locked - Optional, if set to true, your ascension levels will be locked and you must win runs in order to unlock more levels.
+- `imagePath` - Optional, path to an image in your resource folder. This image will be displayed next to your name in the player select menu. 
+The size of the image needs to be 40x40 to be displayed correctly.
+- `id` - This id is used to access your ascension data for later. The id can be anything as long as it is unique.
+- `name` - Name for your ascension data set, which will be displayed in the character select menu and during your run. Preferably, this would be less than 20 characters, otherwise it will be displayed over numbers and stuff.
+- `ascensionText` - A string array where your descriptions for each ascension level are stored. The size of this array determines how many levels your ascension data contains.
+- `locked` - Optional, if set to true your ascension levels will be locked and you must win runs in order to unlock higher levels.
 
-In order to access your data's selected level you use the following method:
+In order to access your data's selected level, you use the following method:
 
 `AscensionManager.getAscensionLvl("yourRegisteredID")`
 
-Most likely you would use the above method in order to check an if statement, for instance, if your chosen level is equal or higher than a certain number, in that case you can use the shorthand method:
+Most likely, you would use the above method in order to check an if statement, maybe something like if your chosen level is equal or higher than a certain number, in that case you can use the shorthand method:
 
 ```Java
 if (AscensionManager.isLvlActive("yourId", intToCheck)) {
