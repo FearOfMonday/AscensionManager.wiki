@@ -7,7 +7,7 @@ To unlock your data, you can call AscensionMod and use the following method:
 
 `AscensionMod.unlockAscension("yourId");`
 
-To set up a config button, read [BaseMod's Wiki Page](https://github.com/daviscook477/BaseMod/wiki/Mod-Badges) or have a look at some other mods' source code, like my [other mod]().
+To set up a config button, read [BaseMod's Wiki Page](https://github.com/daviscook477/BaseMod/wiki/Mod-Badges) or have a look at some other mods' source code, like my [other mod](https://github.com/FearOfMonday/ExtraDifficulties/blob/master/src/main/java/ExtraDifficulties/ExtraDifficultiesMod.java).
 
 ## Method 2: Register your id to AscensionMod
 If you don't know how or are too lazy to make your unlocking mechanism, you can register your id with AscensionMod.
